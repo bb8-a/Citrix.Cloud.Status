@@ -3,7 +3,7 @@
     RootModule = 'Citrix.Cloud.Status.psm1'
 
     # Version number of this module
-    ModuleVersion = '1.0.0'
+    ModuleVersion = '1.0.0.1'
 
     # Supported PSEditions (Windows PowerShell 5.1 = Desktop, PowerShell 7 = Core)
     CompatiblePSEditions = @('Desktop', 'Core')
