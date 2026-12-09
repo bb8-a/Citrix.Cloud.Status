@@ -1,6 +1,3 @@
-# SPDX-License-Identifier: MIT
-# Copyright (c) 2024-2026 Oort Cloud Systems. See LICENSE in the repository root.
-# Not affiliated with or endorsed by Cloud Software Group or Citrix.
 @{
     # Script module file associated with this manifest
     RootModule = 'Citrix.Cloud.Status.psm1'
@@ -21,10 +18,10 @@
     CompanyName = 'Oort Cloud Systems'
 
     # Copyright statement for this module
-    Copyright = '(c) 2024-2026 Oort Cloud Systems. All rights reserved. Licensed under the MIT License.'
+    Copyright = '(c) 2026 Oort Cloud Systems. All rights reserved. Licensed under the MIT License.'
 
     # Description of the functionality provided by this module
-    Description = 'Reads the public Citrix Cloud service health dashboard (status.cloud.com): current status, incident history and the scheduled maintenance calendar. No authentication is required. Not affiliated with or endorsed by Cloud Software Group or Citrix.'
+    Description = 'Reads the public Citrix Cloud service health dashboard (status.cloud.com): current status, incident history and the scheduled maintenance calendar. No authentication is required.' 
 
     # Minimum version of the PowerShell engine required by this module
     PowerShellVersion = '5.1'

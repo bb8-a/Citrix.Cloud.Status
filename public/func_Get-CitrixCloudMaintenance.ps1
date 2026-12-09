@@ -63,7 +63,6 @@ function Get-CitrixCloudMaintenance
         System.Management.Automation.PSCustomObject (Citrix.Cloud.StatusMaintenance)
 
     .NOTES
-        Copyright (c) 2024-2026 Oort Cloud Systems. All rights reserved.
         Licensed under the MIT License; see the LICENSE file in the repository root.
         Not affiliated with or endorsed by Cloud Software Group or Citrix.
 

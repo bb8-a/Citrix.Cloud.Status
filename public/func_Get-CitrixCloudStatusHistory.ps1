@@ -65,7 +65,6 @@ function Get-CitrixCloudStatusHistory
         System.Management.Automation.PSCustomObject (Citrix.Cloud.StatusIncident)
 
     .NOTES
-        Copyright (c) 2024-2026 Oort Cloud Systems. All rights reserved.
         Licensed under the MIT License; see the LICENSE file in the repository root.
         Not affiliated with or endorsed by Cloud Software Group or Citrix.
 
