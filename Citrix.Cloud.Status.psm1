@@ -1,7 +1,7 @@
 <#
     Module Name: Citrix.Cloud.Status
     Description: Cross-platform (Windows PowerShell 5.1, and PowerShell 7 on Windows, macOS and Linux) module that reads the public Citrix Cloud service health dashboard at https://status.cloud.com. It returns the current status, the incident history and the scheduled maintenance calendar by reading the dashboard's public Atom feeds (/atom/incidents and /atom/maintenances). The dashboard is a StatusHub site and has no documented JSON API.
-    Security amd privacy notes:
+    Security and privacy notes:
         - No authentication and no secrets
         - The status feeds are public, so this module does not sign in, does not need Citrix.Cloud.Authentication and does not store tokens or credentials. Requests are anonymous HTTPS GET requests to status.cloud.com (or the host you pass with -BaseUri). Feed text is returned as data and is never executed. Descriptions contain HTML, so do not render them in a web page without encoding them first. Use the DescriptionText property for plain text.
 #>
